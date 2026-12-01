@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>杭州 · 初见行程方案</title>
+<style>
+:root{--ink:#24312d;--muted:#738079;--cream:#f7f5ef;--card:#fffefa;--green:#557568;--line:#e8e5dc;--gold:#b38a55}
+*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font-family:Inter,"PingFang SC","Microsoft YaHei",sans-serif}
+header{padding:42px 22px 28px;text-align:center;background:linear-gradient(135deg,#e8eee7,#f7f2e8)}
+.eyebrow{font-size:12px;letter-spacing:3px;color:var(--green)}h1{font-family:"Noto Serif SC","Songti SC",serif;font-size:clamp(27px,5vw,40px);font-weight:500;margin:12px 0 8px}.sub{color:var(--muted);font-size:14px}
+.wrap{max-width:1000px;margin:28px auto;padding:0 18px 50px}
+.tabs{display:flex;gap:10px;justify-content:center;margin-bottom:22px}.tab{border:1px solid var(--line);background:#fffefa;padding:11px 24px;border-radius:999px;cursor:pointer;color:var(--ink);font-size:14px}.tab.active{background:var(--green);color:white;border-color:var(--green)}
+.panel{display:none}.panel.active{display:block}.intro{display:flex;justify-content:space-between;gap:16px;align-items:flex-start;margin:8px 0 20px}.intro h2{font-size:22px;margin:0 0 7px;font-weight:600}.intro p{margin:0;color:var(--muted);font-size:14px;line-height:1.7}.tag{white-space:nowrap;border:1px solid #d8dfd7;color:var(--green);border-radius:99px;padding:7px 11px;font-size:12px}
+.route{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;margin-bottom:16px}.route h3{font-size:14px;margin:0 0 14px;color:var(--muted);font-weight:500}
+.stops{display:grid;grid-template-columns:1fr 34px 1fr 34px 1fr;align-items:center;gap:7px}.stop{min-width:0}.stop small{display:block;color:var(--gold);font-size:11px;margin-bottom:6px}.stop strong{display:block;font-size:14px;line-height:1.5}.stop span{display:block;color:var(--muted);font-size:12px;margin-top:4px;line-height:1.5}.arrow{text-align:center;color:#b6b9ad;font-size:20px}
+.legs{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:17px}.leg{background:#f6f6f0;border-radius:12px;padding:11px 13px;font-size:12px;color:var(--muted)}.leg b{display:block;color:var(--ink);font-size:12px;margin-bottom:5px}.leg a,.maplink{color:var(--green);text-decoration:none;font-weight:600}.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.place{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden}.place button{width:100%;text-align:left;background:none;border:0;padding:17px 18px;cursor:pointer;color:inherit}.place .kind{font-size:11px;color:var(--gold);letter-spacing:1px}.place h3{font-size:16px;margin:7px 0 5px}.place .addr{font-size:12px;color:var(--muted);line-height:1.6}.details{display:none;padding:0 18px 17px;font-size:13px;color:#66736c;line-height:1.8}.place.open .details{display:block}.details a{color:var(--green);text-decoration:none;font-weight:600}.hint{font-size:12px;color:var(--muted);line-height:1.7;margin:14px 2px 0}
+footer{text-align:center;color:#9a9d93;font-size:11px;padding:22px}
+@media(max-width:650px){.intro{display:block}.tag{display:inline-block;margin-top:12px}.stops{grid-template-columns:1fr}.arrow{transform:rotate(90deg);height:14px}.legs,.cards{grid-template-columns:1fr}.route{padding:16px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="eyebrow">HANGZHOU · A FIRST MEETING</div>
+  <h1>杭州 · 初见行程方案</h1>
+  <div class="sub">把晚餐、体验与相处节奏安排得从容一点</div>
+</header>
+<main class="wrap">
+  <nav class="tabs" aria-label="方案选择">
+    <button class="tab active" data-tab="A">方案 A</button>
+    <button class="tab" data-tab="B">方案 B</button>
+    <button class="tab" data-tab="C">方案 C</button>
+  </nav>
+
+  <section class="panel active" id="A">
+    <div class="intro"><div><h2>A · 艺术园区氛围</h2><p>晚餐后直接进入东巢艺术公园，减少转场，把时间留给聊天、拍照和轻松逛逛。</p></div><span class="tag">同片区衔接</span></div>
+    <div class="route">
+      <h3>行程路线</h3>
+      <div class="stops">
+        <div class="stop"><small>起点</small><strong>湘湖家园</strong><span>出发</span></div><div class="arrow">→</div>
+        <div class="stop"><small>第一站 · 晚餐</small><strong>泰晤士河畔 Bistro</strong><span>萧杭路 689 号 20 幢 04 号</span></div><div class="arrow">→</div>
+        <div class="stop"><small>第二站 · 轻松体验</small><strong>浙农·东巢艺术公园</strong><span>萧杭路 689 号</span></div>
+      </div>
+      <div class="legs">
+        <div class="leg"><b>湘湖家园 → 餐厅</b><a target="_blank" rel="noopener" href="https://uri.amap.com/search?keyword=泰晤士河畔bistro东巢艺术公园店&city=杭州">打开地图查询车程与距离 ↗</a></div>
+        <div class="leg"><b>餐厅 → 艺术公园</b><a target="_blank" rel="noopener" href="https://uri.amap.com/search?keyword=浙农东巢艺术公园&city=杭州">查看园区位置 ↗</a><br>同属萧杭路 689 号片区，具体步行距离以店铺入口为准。</div>
+      </div>
+    </div>
+    <div class="cards">
+      <article class="place"><button><span class="kind">DINNER · 晚餐</span><h3>泰晤士河畔 Bistro</h3><div class="addr">萧山区北干街道萧杭路 689 号 20 幢 04 号</div></button><div class="details">窑炉披萨、炭火牛排等西式餐食，环境偏氛围感。若对方仍不舒服，点餐时可优先询问清淡、少油、不辣的选择。<br><a target="_blank" rel="noopener" href="https://uri.amap.com/search?keyword=泰晤士河畔bistro东巢艺术公园店&city=杭州">地图与店铺位置 ↗</a></div></article>
+      <article class="place"><button><span class="kind">WALK · 艺术空间</span><h3>浙农·东巢艺术公园</h3><div class="addr">萧山区北干街道萧杭路 689 号</div></button><div class="details">老厂房改造的艺术文创园区，可根据当晚开放情况逛展、拍照或看看手作空间。园区内具体店铺营业时间建议当天确认。<br><a target="_blank" rel="noopener" href="https://uri.amap.com/search?keyword=浙农东巢艺术公园&city=杭州">地图与园区位置 ↗</a></div></article>
+    </div>
+    <p class="hint">提示：园区内 DIY 店铺及咖啡馆的当日营业情况尚需确认；如果身体状态一般，可以只在园区内短暂停留，不必安排长时间步行。</p>
+  </section>
+
+  <section class="panel" id="B">
+    <div class="intro"><div><h2>B · 安静舒适路线</h2><p>以清淡晚餐和室内活动为主，整体节奏最轻松，也方便根据身体状态随时调整。</p></div><span class="tag">优先考虑</span></div>
+    <div class="route">
+      <h3>行程路线</h3>
+      <div class="stops">
+        <div class="stop"><small>起点</small><strong>湘湖家园</strong><span>出发</span></div><div class="arrow">→</div>
+        <div class="stop"><small>第一站 · 晚餐</small><strong>雁来轩中餐厅</strong><span>湘湖路 1515 号 · 开元森泊内</span></div><div class="arrow">→</div>
+        <div class="stop"><small>第二站 · 电影</small><strong>恒隆电影大世界</strong><span>山阴路 688 号 · 众安恒隆广场 D 座 5 楼</span></div>
+      </div>
+      <div class="legs">
+        <div class="leg"><b>湘湖家园 → 雁来轩</b><a target="_blank" rel="noopener" href="https://uri.amap.com/search?keyword=杭州开元森泊雁来轩中餐厅&city=杭州">打开地图查询车程与距离 ↗</a></div>
+        <div class="leg"><b>雁来轩 → 电影院</b><a target="_blank" rel="noopener" href="https://uri.amap.com/dir?from=杭州开元森泊雁来轩中餐厅&to=恒隆电影大世界杭州&mode=car&coordinate=gaode">打开地图查询车程与距离 ↗</a></div>
+      </div>
+    </div>
+    <div class="cards">
+      <article class="place"><button><span class="kind">DINNER · 晚餐</span><h3>杭州开元森泊 · 雁来轩中餐厅</h3><div class="addr">萧山区湘湖路 1515 号，杭州开元森泊度假酒店内</div></button><div class="details">中餐环境相对正式，适合安排舒适的晚餐。点菜时可说明希望少油、少盐、不辣，优先考虑蒸菜、清汤、豆腐和时蔬；具体菜品以当日菜单为准。<br><a target="_blank" rel="noopener" href="https://uri.amap.com/search?keyword=杭州开元森泊雁来轩中餐厅&city=杭州">地图与店铺位置 ↗</a></div></article>
+      <article class="place"><button><span class="kind">MOVIE · 电影</span><h3>恒隆电影大世界</h3><div class="addr">萧山区山阴路 688 号，众安恒隆广场 D 座 5 楼</div></button><div class="details">饭后坐着看电影，体力消耗小。建议先确认场次、座位和影片时长，再决定是否安排。<br><a target="_blank" rel="noopener" href="https://uri.amap.com/search?keyword=恒隆电影大世界&city=杭州">地图与影院位置 ↗</a></div></article>
+      <article class="place"><button><span class="kind">ALTERNATIVE · 备选</span><h3>黑鲸私人影院</h3><div class="addr">众安恒隆广场 B 座 3 楼 L3-8</div></button><div class="details">可作为普通影院之外的备选。包间、影片片源、价格及营业情况建议提前向商家确认。<br><a target="_blank" rel="noopener" href="https://uri.amap.com/search?keyword=黑鲸私人影院众安恒隆广场&city=杭州">地图与店铺位置 ↗</a></div></article>
+    </div>
+    <p class="hint">提示：如果对方当晚仍不舒服，电影可以视状态取消，晚餐后直接休息也完全可以。</p>
+  </section>
+
+  <section class="panel" id="C">
+    <div class="intro"><div><h2>C · 一起动手体验</h2><p>晚餐后安排手作体验，比单纯吃饭更有参与感；适合想留下一个共同作品的情况。</p></div><span class="tag">互动体验</span></div>
+    <div class="route">
+      <h3>行程路线</h3>
+      <div class="stops">
+        <div class="stop"><small>起点</small><strong>湘湖家园</strong><span>出发</span></div><div class="arrow">→</div>
+        <div class="stop"><small>第一站 · 晚餐</small><strong>意坊 · 意大利菜</strong><span>钱江世纪公园 B 区 12 幢 2 单元</span></div><div class="arrow">→</div>
+        <div class="stop"><small>第二站 · DIY</small><strong>灵子 DIY 手工坊</strong><span>萧山区永久路 199–201 号</span></div>
+      </div>
+      <div class="legs">
+        <div class="leg"><b>湘湖家园 → 意坊</b><a target="_blank" rel="noopener" href="https://uri.amap.com/search?keyword=意坊约会圣地意大利菜钱江世纪公园店&city=杭州">打开地图查询车程与距离 ↗</a></div>
+        <div class="leg"><b>意坊 → 灵子 DIY</b><a target="_blank" rel="noopener" href="https://uri.amap.com/dir?from=意坊钱江世纪公园&to=灵子DIY手工坊杭州&mode=car&coordinate=gaode">打开地图查询车程与距离 ↗</a></div>
+      </div>
+    </div>
+    <div class="cards">
+      <article class="place"><button><span class="kind">DINNER · 晚餐</span><h3>意坊 · 意大利菜</h3><div class="addr">萧山区观澜路，钱江世纪公园 B 区 12 幢 2 单元</div></button><div class="details">意式餐厅，适合慢慢吃、聊天。菜品可能涉及奶油、芝士或较丰富的调味；若需要清淡饮食，建议提前询问可否调整。<br><a target="_blank" rel="noopener" href="https://uri.amap.com/search?keyword=意坊钱江世纪公园店&city=杭州">地图与店铺位置 ↗</a></div></article>
+      <article class="place"><button><span class="kind">DIY · 手作</span><h3>灵子 DIY 手工坊</h3><div class="addr">萧山区永久路 199–201 号</div></button><div class="details">可以作为共同手作体验的候选地点。当前公开信息不足以确认具体项目、营业时间和预约方式，建议先联系商家确认当日可做项目及是否需要预约。<br><a target="_blank" rel="noopener" href="https://uri.amap.com/search?keyword=灵子DIY手工坊杭州&city=杭州">地图与店铺位置 ↗</a></div></article>
+    </div>
+    <p class="hint">提示：DIY 项目和营业时间需要提前核实；如果当天不方便久坐或动手，可以改成附近喝饮品、聊天。</p>
+  </section>
+  <footer>距离与驾车时间以点击后的高德地图实时路线为准；页面不预填未经核实的公里数。</footer>
+</main>
+<script>
+document.querySelectorAll('.tab').forEach(btn=>btn.addEventListener('click',()=>{
+  document.querySelectorAll('.tab').forEach(x=>x.classList.toggle('active',x===btn));
+  document.querySelectorAll('.panel').forEach(x=>x.classList.toggle('active',x.id===btn.dataset.tab));
+}));
+document.querySelectorAll('.place button').forEach(btn=>btn.addEventListener('click',()=>btn.parentElement.classList.toggle('open')));
+</script>
+</body>
+</html>
